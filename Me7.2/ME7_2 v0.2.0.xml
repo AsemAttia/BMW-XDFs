@@ -1,0 +1,1381 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--Version 0.2.0 Made by Fabio-->
+<!--01.06.2021-->
+<roms>
+ <rom>
+  <romid>
+   <xmlid>BMWBOSCH72</xmlid>
+   <ecuid>6901R412</ecuid>
+   <year>2001</year>
+   <market>EU</market>
+   <make>BMW</make>
+   <model>E39/X5</model>
+   <submodel>Bosch ME 7.2</submodel>
+   <transmission>MT/AT</transmission>
+   <filesize>64kb</filesize>
+   </romid>
+<table type="2D" name="ESKONF - Configuration of power stage (Actuators)" category="Project Config" storagetype="uint8" endian="little" sizey="8" sizex="1" userlevel="1">
+<scaling units=" " expression="x" to_byte="x"  format="0" fineincrement="0" coarseincrement="0" min="0" max="100" />
+	<table type="X Axis" name="" sizex="1">
+		<data></data>
+	</table>
+	<table type="Y Axis" name="" sizey="8">
+		<data>0</data>
+		<data>1</data>
+		<data>2</data>
+		<data>3</data>
+		<data>4</data>
+		<data>5</data>
+		<data>6</data>
+		<data>7</data>
+	</table>
+	<description>ESKONF Read Guide About it.</description>
+</table>
+<table type="2D" name="NMAX - Engine Speed Limiter" category="Limiters" storagetype="int16" endian="little" sizey="1" sizex="1" userlevel="1">
+	<scaling units="RPM" expression="x*.25" to_byte="x/.25"  format="0" fineincrement="5" coarseincrement="100" min="2500" max="7200" />
+	<table type="X Axis" name="Engine Speed (RPM)" sizex="1">
+		<data></data>
+	</table>
+	<table type="Y Axis" name="" sizey="1">
+		<data></data>
+	</table>
+	<description>Stock RPM: 6100 | Max Safe RPM: 6500.</description>
+</table>
+
+<table type="2D" name="NWEM - Resume Engine Speed" category="Fuel Overrun" storagetype="int8" endian="little" sizey="5" sizex="1" userlevel="1">
+	<scaling units="ms" expression="x*40" to_byte="x/40"  format="0" fineincrement="5" coarseincrement="100" min="0" max="9000" />
+	<table type="X Axis" name="Engine Speed (RPM)" sizex="1">
+		<data></data>
+	</table>
+	<table type="Y Axis" name="" sizey="5">
+		<data>-24.75</data>
+		<data>-9.75</data>
+		<data>32.25</data>
+		<data>60.00</data>
+		<data>90.00</data>
+	</table>
+	<description>Resume Engine Speed.</description>
+</table>
+<table type="3D" name="KFTVSAM - Delay time for Fuel CutOff Manual" category="Fuel Overrun" storagetype="int8" sizey="8" sizex="5" userlevel="1">
+	<scaling units="ms" expression="x*.02" to_byte="x/.02"  format="0.0000" fineincrement="0.0001" coarseincrement=".1" min="0" max="5.1" />
+	<table type="X Axis" name="Temperature *C" sizex="5">
+		<data>-24.75</data>
+		<data>-9.75</data>
+		<data>32.25</data>
+		<data>60.00</data>
+		<data>90.00</data>
+	</table>
+	<table type="Y Axis" name="Engine Speed (RPM)" sizey="8">
+		<data>200</data>
+		<data>520</data>
+		<data>800</data>
+		<data>1200</data>
+		<data>2000</data>
+		<data>2600</data>
+		<data>3000</data>
+		<data>6000</data>
+	</table>
+	<description>Delay Time for Fuel CutOff Manual Gearbox.</description>
+</table>
+<table type="3D" name="KFTVSA - Delay time for Fuel CutOff" category="Fuel Overrun" storagetype="int8" sizey="8" sizex="5" userlevel="1">
+	<scaling units="ms" expression="x*.02" to_byte="x/.02"  format="0.0000" fineincrement="0.0001" coarseincrement=".1" min="0" max="5.1" />
+	<table type="X Axis" name="Temperature *C" sizex="5">
+		<data>-24.75</data>
+		<data>-9.75</data>
+		<data>32.25</data>
+		<data>60.00</data>
+		<data>90.00</data>
+	</table>
+	<table type="Y Axis" name="Engine Speed (RPM)" sizey="8">
+		<data>200</data>
+		<data>520</data>
+		<data>800</data>
+		<data>1200</data>
+		<data>2000</data>
+		<data>2600</data>
+		<data>3000</data>
+		<data>6000</data>
+	</table>
+	<description>Delay Time for Fuel CutOff.</description>
+</table>
+<table type="2D" name="TEMIN - Minimum Injector Time" category="Injector Settings" storagetype="int16" endian="little" sizey="1" userlevel="1">
+	<scaling units="ms" expression="x*.0032" to_byte="x/.0032"  format="0.0000" fineincrement=".0001" coarseincrement=".001" min="0" max="1" />
+	<table type="X Axis" name="Minimum Injection Time" sizex="1">
+		<data></data>
+	</table>
+	<table type="Y Axis" name="" sizey="1">
+		<data></data>
+	</table>
+	<description>Minimum Injector Time.</description>
+</table>
+<table type="2D" name="KRKTE - Airmass to Fuel Injector Time Conversion" category="Injector Settings" storagetype="uint8" endian="little" sizey="1" userlevel="1">
+	<scaling units="factor" expression="x*.002133" to_byte="x/.002133"  format="0.0000" fineincrement=".0001" coarseincrement=".001" min="0" max="1" />
+	<table type="X Axis" name="Injector Scalar" sizex="1">
+		<data></data>
+	</table>
+	<table type="Y Axis" name="" sizey="1">
+		<data></data>
+	</table>
+	<description>Airmass to Fuel Injector Time Conversion (KRKTE).</description>
+</table>
+<table type="3D" name="TVUB - Injector offset dependent on Voltage" category="Injector Settings" storagetype="int16" endian="little" sizey="1" sizex="5" userlevel="1">
+	<scaling units="ms" expression="x*.003200" to_byte="x/.003200"  format="0.0000" fineincrement="0.0001" coarseincrement=".1" min="0" max="2" />
+	<table type="X Axis" name="Voltage" sizey="5">
+		<data>7,913</data>
+		<data>9,985</data>
+		<data>11,963</data>
+		<data>14,036</data>
+		<data>16,014</data>
+	</table>
+	<table type="Y Axis" name="" sizex="1">
+		<data></data>
+	</table>
+	<description>Injector offset dependent on voltage.</description>
+</table>
+<table type="3D" name="LAMFAVL - Lambda Map at FullLoad" category="Fuel Injection" storagetype="uint8" endian="little" sizex="16" sizey="1" userlevel="1">
+	<scaling units="Lambda (0 Rich | 1.99 Lean)" expression="x/128" to_byte="x*128" format="0.0000" fineincrement=".01" coarseincrement=".01" min="0" max="1.99"/>
+	<table type="X Axis" name="Engine Speed" storagetype="uint8" sizey="16" min="0" max="7000">
+		<scaling units="RPM" expression="x*40" to_byte="x/40" format="0" fineincrement="1" coarseincrement="10" />
+	</table>
+	<table type="Y Axis" name="Lambda" sizex="1">
+		<data></data>
+	</table>
+	<description>Full Load Lambda Map.</description>
+</table>
+<table type="3D" name="LAMFAVL - Lambda Map at Full Load" category="Fuel Injection" storagetype="uint8" endian="little" sizex="16" sizey="1" userlevel="1">
+	<scaling units="Lambda (0 Rich | 1.99 Lean)" expression="x/128" to_byte="x*128" format="0.0000" fineincrement=".01" coarseincrement=".01" min="0" max="1.99"/>
+	<table type="X Axis" name="Engine Speed (RPM)" sizex="16">
+		<data>360</data>
+		<data>440</data>
+		<data>520</data>
+		<data>760</data>
+		<data>1000</data>
+		<data>1240</data>
+		<data>1520</data>
+		<data>2000</data>
+		<data>2520</data>
+		<data>3000</data>
+		<data>3520</data>
+		<data>4000</data>
+		<data>4520</data>
+		<data>5000</data>
+		<data>5520</data>
+		<data>6000</data>
+	</table>
+	<table type="Y Axis" name="Lambda" sizey="1">
+		<data></data>
+	</table>
+	<description>Full Load Lambda Map.</description>
+</table>
+<table type="3D" name="KFLAMFA - Lambda Throttle Map" category="Fuel Injection" storagetype="uint8" endian="little" sizex="16" sizey="12" userlevel="1">
+	<scaling units="Lambda (0 Rich | 1.99 Lean)" expression="x/128" to_byte="x*128" format="0.0000" fineincrement=".01" coarseincrement=".1" min="0" max="1.99"/>
+	<table type="X Axis" name="Throttle Position (%)" sizex="16">
+		<data>15.00</data>
+		<data>20.25</data>
+		<data>25.50</data>
+		<data>30.00</data>
+		<data>35.25</data>
+		<data>40.50</data>
+		<data>45.00</data>
+		<data>50.25</data>
+		<data>55.50</data>
+		<data>60.00</data>
+		<data>65.25</data>
+		<data>70.50</data>
+		<data>75.00</data>
+		<data>80.25</data>
+		<data>85.50</data>
+		<data>90.75</data>
+	</table>
+	<table type="Y Axis" name="Engine Speed (RPM)" sizey="12">
+		<data>3240</data>
+		<data>3520</data>
+		<data>3800</data>
+		<data>4000</data>
+		<data>4240</data>
+		<data>4520</data>
+		<data>4760</data>
+		<data>5000</data>
+		<data>5240</data>
+		<data>5520</data>
+		<data>5760</data>
+		<data>6000</data>
+	</table>
+	<description>Lambda based on driver wish.</description>
+</table>
+<table type="3D" name="KFLAMFA - Lambda ThrottleMap" category="Fuel Injection" storagetype="uint8" endian="little" sizex="11" sizey="12" userlevel="1">
+	<scaling units="Lambda (0 Rich | 1.99 Lean)" expression="x/128" to_byte="x*128" format="0.0000" fineincrement=".01" coarseincrement=".1" min="0" max="1.99"/>
+	<table type="X Axis" name="Load %" storagetype="uint8" sizey="24" min="0" max="200">
+		<scaling units="%" expression="x*.75" to_byte="x/.75" format="0.000" fineincrement="1" coarseincrement="10" />
+	</table>
+	<table type="Y Axis" name="Engine Speed" storagetype="uint8" sizey="16" min="0" max="7000">
+		<scaling units="RPM" expression="x*40" to_byte="x/40" format="0" fineincrement="1" coarseincrement="10" />
+	</table>
+	<description>Lambda based on driver wish.</description>
+</table>
+<table type="3D" name="KFLF - Lambda Map at Part Load" category="Fuel Injection" storagetype="uint8" endian="little" sizex="16" sizey="12" userlevel="1">
+	<scaling units="Lambda (0 Rich | 1.99 Lean)" expression="x/128" to_byte="x*128" format="0.0000" fineincrement=".01" coarseincrement=".1" min="0" max="1.99"/>
+	<table type="X Axis" name="Load %" storagetype="uint8" sizey="24" min="0" max="200">
+		<scaling units="%" expression="x*.75" to_byte="x/.75" format="0.000" fineincrement="1" coarseincrement="10" />
+	</table>
+	<table type="Y Axis" name="Engine Speed" storagetype="uint8" sizey="16" min="0" max="7000">
+		<scaling units="RPM" expression="x*40" to_byte="x/40" format="0" fineincrement="1" coarseincrement="10" />
+	</table>
+	<description>Lambda Request at Part Load</description>
+</table>
+<table type="3D" name="KFLF - Lambda Map at PartLoad" category="Fuel Injection" storagetype="uint8" endian="little" sizex="16" sizey="12" userlevel="1">
+	<scaling units="Lambda (0 Rich | 1.99 Lean)" expression="x/128" to_byte="x*128" format="0.0000" fineincrement=".01" coarseincrement=".1" min="0" max="1.99"/>
+	<table type="X Axis" name="Load %" storagetype="uint8" sizey="24" min="0" max="200">
+		<scaling units="%" expression="x*.75" to_byte="x/.75" format="0.000" fineincrement="1" coarseincrement="10" />
+	</table>
+	<table type="Y Axis" name="Engine Speed" storagetype="uint8" sizey="16" min="0" max="7000">
+		<scaling units="RPM" expression="x*40" to_byte="x/40" format="0" fineincrement="1" coarseincrement="10" />
+	</table>
+	<description>Lambda Request at Part Load</description>
+</table>
+<table type="3D" name="KFMIRL - MAF Target Filling" category="Air-Flow" storagetype="int16" endian="little" sizex="16" sizey="16" userlevel="1">
+	<scaling units="%" expression="x*.023438" to_byte="x/.023438" format="0.0" fineincrement=".1" coarseincrement="1" min="0" max="1536"/>
+	<table type="X Axis" name="Load %" storagetype="uint16" sizey="16" min="0" max="200">
+		<scaling units="%" expression="x*.001526" to_byte="x/.001526" format="0.000" fineincrement="1" coarseincrement="10" />
+	</table>
+	<table type="Y Axis" name="Engine Speed" storagetype="uint16" sizey="16" min="0" max="7000">
+		<scaling units="RPM" expression="x*.25" to_byte="x/.25" format="0" fineincrement="1" coarseincrement="10" />
+	</table>
+	<description>Calculate MAF target filling.</description>
+</table>
+<table type="3D" name="MAF Sensor Scaling" category="MAF Scaling" storagetype="int16" endian="little" sizex="32" sizey="16" userlevel="1">
+	<scaling units="KG/H" expression="x*.1" to_byte="x/.1" format="0.0" fineincrement=".1" coarseincrement="1" min="0" max="5000"/>
+	<table type="X Axis" name="" sizex="32">
+		<data>0</data>
+		<data>1</data>
+		<data>2</data>
+		<data>3</data>
+		<data>4</data>
+		<data>5</data>
+		<data>6</data>
+		<data>7</data>
+		<data>8</data>
+		<data>9</data>
+		<data>10</data>
+		<data>11</data>
+		<data>12</data>
+		<data>13</data>
+		<data>14</data>
+		<data>15</data>
+		<data>16</data>
+		<data>17</data>
+		<data>18</data>
+		<data>19</data>
+		<data>20</data>
+		<data>21</data>
+		<data>22</data>
+		<data>23</data>
+		<data>24</data>
+		<data>25</data>
+		<data>26</data>
+		<data>27</data>
+		<data>28</data>
+		<data>29</data>
+		<data>30</data>
+		<data>31</data>
+	</table>
+	<table type="Y Axis" name="" sizey="16">
+		<data>0</data>
+		<data>1</data>
+		<data>2</data>
+		<data>3</data>
+		<data>4</data>
+		<data>5</data>
+		<data>6</data>
+		<data>7</data>
+		<data>8</data>
+		<data>9</data>
+		<data>10</data>
+		<data>11</data>
+		<data>12</data>
+		<data>13</data>
+		<data>14</data>
+		<data>15</data>
+	</table>
+	<description>Map used to scale the MAF sensor.</description>
+</table>
+<table type="2D" name="MLMAX - Maximum AirFlow" category="Air-Flow" storagetype="int16" endian="little" sizey="1" userlevel="1">
+	<scaling units="KG/H" expression="x*0.1" to_byte="x/0.1"  format="0" fineincrement="1" coarseincrement="10" min="0" max="6550" />
+	<table type="X Axis" name="Maximum Airflow" storagetype="int16">
+		<data></data>
+	</table>
+	<table type="Y Axis" name="" storagetype="int16">
+		<data></data>
+	</table>
+	<description>Maximum air flow for load calculation according to SAE J1979</description>
+</table>
+<table type="3D" name="KFMLDMX - MAF Plausibility Upper Limit" category="Air-Flow" storagetype="int16" endian="little" sizex="8" sizey="8" userlevel="1" >
+	<scaling units="KG/H" expression="x*.1" to_byte="x/.1" format="0.00" fineincrement=".5" coarseincrement="1" min="-30" max="50"/>
+	<table type="X Axis" name="Engine Speed" storagetype="uint16" sizey="8" min="0" max="200">
+		<scaling units="RPM" expression="x*.25" to_byte="x/.25" format="0.000" fineincrement="1" coarseincrement="10" />
+	</table>
+	<table type="Y Axis" name="TPS" storagetype="uint16" sizey="8" min="0" max="7000">
+		<scaling units="% DK" expression="x*.024414" to_byte="x/.024414" format="0" fineincrement="1" coarseincrement="10" />
+	</table>
+	<description>Used to compare MAF values to the upper limit.</description>
+</table>
+<table type="2D" name="MLHFM - MAF Linearization table" category="MAF Scaling" storagetype="int16" endian="little" sizey="512" userlevel="1">
+	<scaling units="KG/H" expression="x*0.1" to_byte="x/0.1"  format="0.00" fineincrement=".1" coarseincrement="10" min="0" max="6550" />
+	<table type="X Axis" name="KG/H" storagetype="int8">
+		<data></data>
+	</table>
+	<table type="Y Axis" name="" storagetype="int16">
+		<data>0.0000</data>
+		<data>0.0098</data>
+		<data>0.0195</data>
+		<data>0.0293</data>
+		<data>0.0391</data>
+		<data>0.0488</data>
+		<data>0.0586</data>
+		<data>0.0684</data>
+		<data>0.0781</data>
+		<data>0.0879</data>
+		<data>0.0977</data>
+		<data>0.1074</data>
+		<data>0.1172</data>
+		<data>0.1270</data>
+		<data>0.1367</data>
+		<data>0.1465</data>
+		<data>0.1563</data>
+		<data>0.1660</data>
+		<data>0.1758</data>
+		<data>0.1855</data>
+		<data>0.1953</data>
+		<data>0.2051</data>
+		<data>0.2148</data>
+		<data>0.2246</data>
+		<data>0.2344</data>
+		<data>0.2441</data>
+		<data>0.2539</data>
+		<data>0.2637</data>
+		<data>0.2734</data>
+		<data>0.2832</data>
+		<data>0.2930</data>
+		<data>0.3027</data>
+		<data>0.3125</data>
+		<data>0.3223</data>
+		<data>0.3320</data>
+		<data>0.3418</data>
+		<data>0.3516</data>
+		<data>0.3613</data>
+		<data>0.3711</data>
+		<data>0.3809</data>
+		<data>0.3906</data>
+		<data>0.4004</data>
+		<data>0.4102</data>
+		<data>0.4199</data>
+		<data>0.4297</data>
+		<data>0.4395</data>
+		<data>0.4492</data>
+		<data>0.4590</data>
+		<data>0.4688</data>
+		<data>0.4785</data>
+		<data>0.4883</data>
+		<data>0.4980</data>
+		<data>0.5078</data>
+		<data>0.5176</data>
+		<data>0.5273</data>
+		<data>0.5371</data>
+		<data>0.5469</data>
+		<data>0.5566</data>
+		<data>0.5664</data>
+		<data>0.5762</data>
+		<data>0.5859</data>
+		<data>0.5957</data>
+		<data>0.6055</data>
+		<data>0.6152</data>
+		<data>0.6250</data>
+		<data>0.6348</data>
+		<data>0.6445</data>
+		<data>0.6543</data>
+		<data>0.6641</data>
+		<data>0.6738</data>
+		<data>0.6836</data>
+		<data>0.6934</data>
+		<data>0.7031</data>
+		<data>0.7129</data>
+		<data>0.7227</data>
+		<data>0.7324</data>
+		<data>0.7422</data>
+		<data>0.7520</data>
+		<data>0.7617</data>
+		<data>0.7715</data>
+		<data>0.7813</data>
+		<data>0.7910</data>
+		<data>0.8008</data>
+		<data>0.8105</data>
+		<data>0.8203</data>
+		<data>0.8301</data>
+		<data>0.8398</data>
+		<data>0.8496</data>
+		<data>0.8594</data>
+		<data>0.8691</data>
+		<data>0.8789</data>
+		<data>0.8887</data>
+		<data>0.8984</data>
+		<data>0.9082</data>
+		<data>0.9180</data>
+		<data>0.9277</data>
+		<data>0.9375</data>
+		<data>0.9473</data>
+		<data>0.9570</data>
+		<data>0.9668</data>
+		<data>0.9766</data>
+		<data>0.9863</data>
+		<data>0.9961</data>
+		<data>1.0059</data>
+		<data>1.0156</data>
+		<data>1.0254</data>
+		<data>1.0352</data>
+		<data>1.0449</data>
+		<data>1.0547</data>
+		<data>1.0645</data>
+		<data>1.0742</data>
+		<data>1.0840</data>
+		<data>1.0938</data>
+		<data>1.1035</data>
+		<data>1.1133</data>
+		<data>1.1230</data>
+		<data>1.1328</data>
+		<data>1.1426</data>
+		<data>1.1523</data>
+		<data>1.1621</data>
+		<data>1.1719</data>
+		<data>1.1816</data>
+		<data>1.1914</data>
+		<data>1.2012</data>
+		<data>1.2109</data>
+		<data>1.2207</data>
+		<data>1.2305</data>
+		<data>1.2402</data>
+		<data>1.2500</data>
+		<data>1.2598</data>
+		<data>1.2695</data>
+		<data>1.2793</data>
+		<data>1.2891</data>
+		<data>1.2988</data>
+		<data>1.3086</data>
+		<data>1.3184</data>
+		<data>1.3281</data>
+		<data>1.3379</data>
+		<data>1.3477</data>
+		<data>1.3574</data>
+		<data>1.3672</data>
+		<data>1.3770</data>
+		<data>1.3867</data>
+		<data>1.3965</data>
+		<data>1.4063</data>
+		<data>1.4160</data>
+		<data>1.4258</data>
+		<data>1.4355</data>
+		<data>1.4453</data>
+		<data>1.4551</data>
+		<data>1.4648</data>
+		<data>1.4746</data>
+		<data>1.4844</data>
+		<data>1.4941</data>
+		<data>1.5039</data>
+		<data>1.5137</data>
+		<data>1.5234</data>
+		<data>1.5332</data>
+		<data>1.5430</data>
+		<data>1.5527</data>
+		<data>1.5625</data>
+		<data>1.5723</data>
+		<data>1.5820</data>
+		<data>1.5918</data>
+		<data>1.6016</data>
+		<data>1.6113</data>
+		<data>1.6211</data>
+		<data>1.6309</data>
+		<data>1.6406</data>
+		<data>1.6504</data>
+		<data>1.6602</data>
+		<data>1.6699</data>
+		<data>1.6797</data>
+		<data>1.6895</data>
+		<data>1.6992</data>
+		<data>1.7090</data>
+		<data>1.7188</data>
+		<data>1.7285</data>
+		<data>1.7383</data>
+		<data>1.7480</data>
+		<data>1.7578</data>
+		<data>1.7676</data>
+		<data>1.7773</data>
+		<data>1.7871</data>
+		<data>1.7969</data>
+		<data>1.8066</data>
+		<data>1.8164</data>
+		<data>1.8262</data>
+		<data>1.8359</data>
+		<data>1.8457</data>
+		<data>1.8555</data>
+		<data>1.8652</data>
+		<data>1.8750</data>
+		<data>1.8848</data>
+		<data>1.8945</data>
+		<data>1.9043</data>
+		<data>1.9141</data>
+		<data>1.9238</data>
+		<data>1.9336</data>
+		<data>1.9434</data>
+		<data>1.9531</data>
+		<data>1.9629</data>
+		<data>1.9727</data>
+		<data>1.9824</data>
+		<data>1.9922</data>
+		<data>2.0020</data>
+		<data>2.0117</data>
+		<data>2.0215</data>
+		<data>2.0313</data>
+		<data>2.0410</data>
+		<data>2.0508</data>
+		<data>2.0605</data>
+		<data>2.0703</data>
+		<data>2.0801</data>
+		<data>2.0898</data>
+		<data>2.0996</data>
+		<data>2.1094</data>
+		<data>2.1191</data>
+		<data>2.1289</data>
+		<data>2.1387</data>
+		<data>2.1484</data>
+		<data>2.1582</data>
+		<data>2.1680</data>
+		<data>2.1777</data>
+		<data>2.1875</data>
+		<data>2.1973</data>
+		<data>2.2070</data>
+		<data>2.2168</data>
+		<data>2.2266</data>
+		<data>2.2363</data>
+		<data>2.2461</data>
+		<data>2.2559</data>
+		<data>2.2656</data>
+		<data>2.2754</data>
+		<data>2.2852</data>
+		<data>2.2949</data>
+		<data>2.3047</data>
+		<data>2.3145</data>
+		<data>2.3242</data>
+		<data>2.3340</data>
+		<data>2.3438</data>
+		<data>2.3535</data>
+		<data>2.3633</data>
+		<data>2.3730</data>
+		<data>2.3828</data>
+		<data>2.3926</data>
+		<data>2.4023</data>
+		<data>2.4121</data>
+		<data>2.4219</data>
+		<data>2.4316</data>
+		<data>2.4414</data>
+		<data>2.4512</data>
+		<data>2.4609</data>
+		<data>2.4707</data>
+		<data>2.4805</data>
+		<data>2.4902</data>
+		<data>2.5000</data>
+		<data>2.5098</data>
+		<data>2.5195</data>
+		<data>2.5293</data>
+		<data>2.5391</data>
+		<data>2.5488</data>
+		<data>2.5586</data>
+		<data>2.5684</data>
+		<data>2.5781</data>
+		<data>2.5879</data>
+		<data>2.5977</data>
+		<data>2.6074</data>
+		<data>2.6172</data>
+		<data>2.6270</data>
+		<data>2.6367</data>
+		<data>2.6465</data>
+		<data>2.6563</data>
+		<data>2.6660</data>
+		<data>2.6758</data>
+		<data>2.6855</data>
+		<data>2.6953</data>
+		<data>2.7051</data>
+		<data>2.7148</data>
+		<data>2.7246</data>
+		<data>2.7344</data>
+		<data>2.7441</data>
+		<data>2.7539</data>
+		<data>2.7637</data>
+		<data>2.7734</data>
+		<data>2.7832</data>
+		<data>2.7930</data>
+		<data>2.8027</data>
+		<data>2.8125</data>
+		<data>2.8223</data>
+		<data>2.8320</data>
+		<data>2.8418</data>
+		<data>2.8516</data>
+		<data>2.8613</data>
+		<data>2.8711</data>
+		<data>2.8809</data>
+		<data>2.8906</data>
+		<data>2.9004</data>
+		<data>2.9102</data>
+		<data>2.9199</data>
+		<data>2.9297</data>
+		<data>2.9395</data>
+		<data>2.9492</data>
+		<data>2.9590</data>
+		<data>2.9688</data>
+		<data>2.9785</data>
+		<data>2.9883</data>
+		<data>2.9980</data>
+		<data>3.0078</data>
+		<data>3.0176</data>
+		<data>3.0273</data>
+		<data>3.0371</data>
+		<data>3.0469</data>
+		<data>3.0566</data>
+		<data>3.0664</data>
+		<data>3.0762</data>
+		<data>3.0859</data>
+		<data>3.0957</data>
+		<data>3.1055</data>
+		<data>3.1152</data>
+		<data>3.1250</data>
+		<data>3.1348</data>
+		<data>3.1445</data>
+		<data>3.1543</data>
+		<data>3.1641</data>
+		<data>3.1738</data>
+		<data>3.1836</data>
+		<data>3.1934</data>
+		<data>3.2031</data>
+		<data>3.2129</data>
+		<data>3.2227</data>
+		<data>3.2324</data>
+		<data>3.2422</data>
+		<data>3.2520</data>
+		<data>3.2617</data>
+		<data>3.2715</data>
+		<data>3.2813</data>
+		<data>3.2910</data>
+		<data>3.3008</data>
+		<data>3.3105</data>
+		<data>3.3203</data>
+		<data>3.3301</data>
+		<data>3.3398</data>
+		<data>3.3496</data>
+		<data>3.3594</data>
+		<data>3.3691</data>
+		<data>3.3789</data>
+		<data>3.3887</data>
+		<data>3.3984</data>
+		<data>3.4082</data>
+		<data>3.4180</data>
+		<data>3.4277</data>
+		<data>3.4375</data>
+		<data>3.4473</data>
+		<data>3.4570</data>
+		<data>3.4668</data>
+		<data>3.4766</data>
+		<data>3.4863</data>
+		<data>3.4961</data>
+		<data>3.5059</data>
+		<data>3.5156</data>
+		<data>3.5254</data>
+		<data>3.5352</data>
+		<data>3.5449</data>
+		<data>3.5547</data>
+		<data>3.5645</data>
+		<data>3.5742</data>
+		<data>3.5840</data>
+		<data>3.5938</data>
+		<data>3.6035</data>
+		<data>3.6133</data>
+		<data>3.6230</data>
+		<data>3.6328</data>
+		<data>3.6426</data>
+		<data>3.6523</data>
+		<data>3.6621</data>
+		<data>3.6719</data>
+		<data>3.6816</data>
+		<data>3.6914</data>
+		<data>3.7012</data>
+		<data>3.7109</data>
+		<data>3.7207</data>
+		<data>3.7305</data>
+		<data>3.7402</data>
+		<data>3.7500</data>
+		<data>3.7598</data>
+		<data>3.7695</data>
+		<data>3.7793</data>
+		<data>3.7891</data>
+		<data>3.7988</data>
+		<data>3.8086</data>
+		<data>3.8184</data>
+		<data>3.8281</data>
+		<data>3.8379</data>
+		<data>3.8477</data>
+		<data>3.8574</data>
+		<data>3.8672</data>
+		<data>3.8770</data>
+		<data>3.8867</data>
+		<data>3.8965</data>
+		<data>3.9063</data>
+		<data>3.9160</data>
+		<data>3.9258</data>
+		<data>3.9355</data>
+		<data>3.9453</data>
+		<data>3.9551</data>
+		<data>3.9648</data>
+		<data>3.9746</data>
+		<data>3.9844</data>
+		<data>3.9941</data>
+		<data>4.0039</data>
+		<data>4.0137</data>
+		<data>4.0234</data>
+		<data>4.0332</data>
+		<data>4.0430</data>
+		<data>4.0527</data>
+		<data>4.0625</data>
+		<data>4.0723</data>
+		<data>4.0820</data>
+		<data>4.0918</data>
+		<data>4.1016</data>
+		<data>4.1113</data>
+		<data>4.1211</data>
+		<data>4.1309</data>
+		<data>4.1406</data>
+		<data>4.1504</data>
+		<data>4.1602</data>
+		<data>4.1699</data>
+		<data>4.1797</data>
+		<data>4.1895</data>
+		<data>4.1992</data>
+		<data>4.2090</data>
+		<data>4.2188</data>
+		<data>4.2285</data>
+		<data>4.2383</data>
+		<data>4.2480</data>
+		<data>4.2578</data>
+		<data>4.2676</data>
+		<data>4.2773</data>
+		<data>4.2871</data>
+		<data>4.2969</data>
+		<data>4.3066</data>
+		<data>4.3164</data>
+		<data>4.3262</data>
+		<data>4.3359</data>
+		<data>4.3457</data>
+		<data>4.3555</data>
+		<data>4.3652</data>
+		<data>4.3750</data>
+		<data>4.3848</data>
+		<data>4.3945</data>
+		<data>4.4043</data>
+		<data>4.4141</data>
+		<data>4.4238</data>
+		<data>4.4336</data>
+		<data>4.4434</data>
+		<data>4.4531</data>
+		<data>4.4629</data>
+		<data>4.4727</data>
+		<data>4.4824</data>
+		<data>4.4922</data>
+		<data>4.5020</data>
+		<data>4.5117</data>
+		<data>4.5215</data>
+		<data>4.5313</data>
+		<data>4.5410</data>
+		<data>4.5508</data>
+		<data>4.5605</data>
+		<data>4.5703</data>
+		<data>4.5801</data>
+		<data>4.5898</data>
+		<data>4.5996</data>
+		<data>4.6094</data>
+		<data>4.6191</data>
+		<data>4.6289</data>
+		<data>4.6387</data>
+		<data>4.6484</data>
+		<data>4.6582</data>
+		<data>4.6680</data>
+		<data>4.6777</data>
+		<data>4.6875</data>
+		<data>4.6973</data>
+		<data>4.7070</data>
+		<data>4.7168</data>
+		<data>4.7266</data>
+		<data>4.7363</data>
+		<data>4.7461</data>
+		<data>4.7559</data>
+		<data>4.7656</data>
+		<data>4.7754</data>
+		<data>4.7852</data>
+		<data>4.7949</data>
+		<data>4.8047</data>
+		<data>4.8145</data>
+		<data>4.8242</data>
+		<data>4.8340</data>
+		<data>4.8438</data>
+		<data>4.8535</data>
+		<data>4.8633</data>
+		<data>4.8730</data>
+		<data>4.8828</data>
+		<data>4.8926</data>
+		<data>4.9023</data>
+		<data>4.9121</data>
+		<data>4.9219</data>
+		<data>4.9316</data>
+		<data>4.9414</data>
+		<data>4.9512</data>
+		<data>4.9609</data>
+		<data>4.9707</data>
+		<data>4.9805</data>
+		<data>4.9902</data>
+	</table>
+	<description>MAF offset - For Bosch MAFs, should be 200. For Hitachi, 0. Subtracted from the output of MLHFM.</description>
+</table>
+<table type="2D" name="MLOFS - Offset for Air Mass Flow Meter" category="Air-Flow" storagetype="int16" endian="little" sizey="1" userlevel="1">
+	<scaling units="KG/H" expression="x*0.1" to_byte="x/0.1"  format="0" fineincrement="1" coarseincrement="10" min="0" max="6550" />
+	<table type="X Axis" name="Air Mass Offset" storagetype="int8">
+		<data></data>
+	</table>
+	<table type="Y Axis" name="" storagetype="int8">
+		<data></data>
+	</table>
+	<description>MAF offset - For Bosch MAFs, should be 200. For Hitachi, 0. Subtracted from the output of MLHFM.</description>
+</table>
+<table type="2D" name="SY_WMIN - Minimum Ignition Angle" category="Ignition Timing" storagetype="int8" endian="little" sizey="1" userlevel="1">
+	<scaling units="BTDC" expression="x" to_byte="x"  format="0.00" fineincrement=".5" coarseincrement="1" />
+	<table type="X Axis" name="Minimum Ignition Angle" storagetype="int8">
+		<data></data>
+	</table>
+	<table type="Y Axis" name="" storagetype="int8">
+		<data></data>
+	</table>
+	<description>Minimum Ignition Angle Degree</description>
+</table>	
+<table type="3D" name="KFZW1 - Basic Ignition Timing Variant 1" category="Ignition Timing" storagetype="int8" endian="little" sizex="16" sizey="24" userlevel="1" >
+	<scaling units="BTDC" expression="x*.75" to_byte="x/.75" format="0.00" fineincrement=".5" coarseincrement="1" min="-30" max="50"/>
+	<table type="X Axis" name="Load %" storagetype="uint8" sizey="24" min="0" max="200">
+		<scaling units="%" expression="x*.75" to_byte="x/.75" format="0.000" fineincrement="1" coarseincrement="10" />
+	</table>
+	<table type="Y Axis" name="Engine Speed" storagetype="uint8" sizey="16" min="0" max="7000">
+		<scaling units="RPM" expression="x*40" to_byte="x/40" format="0" fineincrement="1" coarseincrement="10" />
+	</table>
+	<description>Basic Ignition Timing Variant 1</description>
+</table>
+<table type="3D" name="KFZW2 - Basic Ignition Timing Variant 2" category="Ignition Timing" storagetype="int8" endian="little" sizex="16" sizey="24" userlevel="1" >
+	<scaling units="BTDC" expression="x*.75" to_byte="x/.75" format="0.00" fineincrement=".5" coarseincrement="1" min="-30" max="50"/>
+	<table type="X Axis" name="Load %" storagetype="uint8" sizey="24" min="0" max="200">
+		<scaling units="%" expression="x*.75" to_byte="x/.75" format="0.000" fineincrement="1" coarseincrement="10" />
+	</table>
+	<table type="Y Axis" name="Engine Speed" storagetype="uint8" sizey="16" min="0" max="7000">
+		<scaling units="RPM" expression="x*40" to_byte="x/40" format="0" fineincrement="1" coarseincrement="10" />
+	</table>
+	<description>Basic Ignition Timing Variant 2</description>
+</table>
+<table type="3D" name="KFZWOP - Optimal Ignition Timing Variant 1" category="Ignition Timing" storagetype="int8" endian="little" sizex="16" sizey="16" userlevel="1" >
+	<scaling units="BTDC" expression="x*.75" to_byte="x/.75" format="0.00" fineincrement=".5" coarseincrement="1" min="-30" max="50"/>
+	<table type="X Axis" name="Load %" storagetype="uint16" sizey="16" min="0" max="200">
+		<scaling units="%" expression="x*.023438" to_byte="x/.023438" format="0.000" fineincrement="1" coarseincrement="10" />
+	</table>
+	<table type="Y Axis" name="Engine Speed" storagetype="uint16" sizey="16" min="0" max="7000">
+		<scaling units="RPM" expression="x*.25" to_byte="x/.25" format="0" fineincrement="1" coarseincrement="10" />
+	</table>
+	<description>Optimal Ignition Timing Variant 1</description>
+</table>
+<table type="3D" name="KFZWOP2 - Optimal Ignition Timing Variant 2" category="Ignition Timing" storagetype="int8" endian="little" sizex="16" sizey="16" userlevel="1" >
+	<scaling units="BTDC" expression="x*.75" to_byte="x/.75" format="0.00" fineincrement=".5" coarseincrement="1" min="-30" max="50"/>
+	<table type="X Axis" name="Load %" storagetype="uint16" sizey="16" min="0" max="200">
+		<scaling units="%" expression="x*.023438" to_byte="x/.023438" format="0.000" fineincrement="1" coarseincrement="10" />
+	</table>
+	<table type="Y Axis" name="Engine Speed" storagetype="uint16" sizey="16" min="0" max="7000">
+		<scaling units="RPM" expression="x*.25" to_byte="x/.25" format="0" fineincrement="1" coarseincrement="10" />
+	</table>
+	<description>Optimal Ignition Timing Variant 2</description>
+</table>
+<table type="3D" name="KFZWVL - Full Load Ignition Timing" category="Ignition Timing" storagetype="int8" endian="little" sizex="3" sizey="24" userlevel="1" >
+	<scaling units="BTDC" expression="x*.75" to_byte="x/.75" format="0.00" fineincrement=".5" coarseincrement="1" min="-30" max="50"/>
+	<table type="X Axis" name="Load %" storagetype="uint8" sizey="24" min="0" max="200">
+		<scaling units="%" expression="x*.75" to_byte="x/.75" format="0.000" fineincrement="1" coarseincrement="10" />
+	</table>
+	<table type="Y Axis" name="Engine Speed" storagetype="uint8" sizey="16" min="0" max="7000">
+		<scaling units="RPM" expression="x*40" to_byte="x/40" format="0" fineincrement="1" coarseincrement="10" />
+	</table>
+	<description>Full Load Ignition Timing Map</description>
+</table>
+<table type="3D" name="KFZWMN - Minimal Igniton Angle Map" category="Ignition Timing" storagetype="int8" endian="little" sizex="12" sizey="16" userlevel="1" >
+	<scaling units="BTDC" expression="x*.75" to_byte="x/.75" format="0.00" fineincrement=".5" coarseincrement="1" min="-30" max="50"/>
+	<table type="X Axis" name="Load %" storagetype="uint8" sizey="24" min="0" max="200">
+		<scaling units="%" expression="x*.75" to_byte="x/.75" format="0.000" fineincrement="1" coarseincrement="10" />
+	</table>
+	<table type="Y Axis" name="Engine Speed" storagetype="uint8" sizey="16" min="0" max="7000">
+		<scaling units="RPM" expression="x*40" to_byte="x/40" format="0" fineincrement="1" coarseincrement="10" />
+	</table>
+	<description>Minimal Ignition Timing Map</description>
+</table>
+<table type="3D" name="KFZWMNST - Minimal Igniton Angle Map during Warmup" category="Ignition Timing" storagetype="int8" endian="little" sizex="12" sizey="16" userlevel="1" >
+	<scaling units="BTDC" expression="x*.75" to_byte="x/.75" format="0.00" fineincrement=".5" coarseincrement="1" min="-30" max="50"/>
+	<table type="X Axis" name="Load %" storagetype="uint8" sizey="24" min="0" max="200">
+		<scaling units="%" expression="x*.75" to_byte="x/.75" format="0.000" fineincrement="1" coarseincrement="10" />
+	</table>
+	<table type="Y Axis" name="Engine Speed" storagetype="uint8" sizey="16" min="0" max="7000">
+		<scaling units="RPM" expression="x*40" to_byte="x/40" format="0" fineincrement="1" coarseincrement="10" />
+	</table>
+	<description>Minimal Ignition Timing Map during Warmup</description>
+</table>
+<table type="3D" name="KFZWKS - Ignition Angle Map for Knock Protection" category="Ignition Timing" storagetype="int8" endian="little" sizex="10" sizey="16" userlevel="1" >
+	<scaling units="BTDC" expression="x*.75" to_byte="x/.75" format="0.00" fineincrement=".5" coarseincrement="1" min="-30" max="50"/>
+	<table type="X Axis" name="Load %" storagetype="uint8" sizey="24" min="0" max="200">
+		<scaling units="%" expression="x*.75" to_byte="x/.75" format="0.000" fineincrement="1" coarseincrement="10" />
+	</table>
+	<table type="Y Axis" name="Engine Speed" storagetype="uint8" sizey="16" min="0" max="7000">
+		<scaling units="RPM" expression="x*40" to_byte="x/40" format="0" fineincrement="1" coarseincrement="10" />
+	</table>
+	<description>Ignition Angle Map for Knock Protection</description>
+</table>
+<table type="3D" name="KFKRMX - Maximum Ignition Retard due to Knock" category="Ignition Timing" storagetype="int8" endian="little" sizex="3" sizey="16" userlevel="1" >
+	<scaling units="BTDC" expression="x*-.75" to_byte="x/-.75" format="0.00" fineincrement=".5" coarseincrement="1" min="-30" max="50"/>
+	<table type="X Axis" name="Load %" storagetype="uint8" sizey="24" min="0" max="200">
+		<scaling units="%" expression="x*.75" to_byte="x/.75" format="0.000" fineincrement="1" coarseincrement="10" />
+	</table>
+	<table type="Y Axis" name="Engine Speed" storagetype="uint8" sizey="16" min="0" max="7000">
+		<scaling units="RPM" expression="x*40" to_byte="x/40" format="0" fineincrement="1" coarseincrement="10" />
+	</table>
+	<description>Ignition Angle Map for Knock Protection</description>
+</table>
+<table type="Switch" name="CWSTA: Codeword Automatic Comfort Start" category="System Control Toggles" sizey="1">
+      <state name="Enabled" data="1" />
+      <state name="Disabled" data="0" />
+      <description>This enables or disables EWS control of the start relay. This is YES in automatic cars and NO in manaul cars. Needed for conversions/swaps</description>
+	</table>
+<table type="Switch" name="CDHSH: Heater Diagnosis behind Catalyst" category="System Control Toggles" sizey="1">
+      <state name="Enabled" data="1" />
+      <state name="Disabled" data="0" />
+      <description>This enables or disables diagnosis of the heating of the o2 sensor behind your primary catalytic convertors</description>
+</table>
+<table type="Switch" name="CDHSV: Heater Diagnosis before Catalyst" category="System Control Toggles" sizey="1">
+      <state name="Enabled" data="1" />
+      <state name="Disabled" data="0" />
+      <description>This enables or disables diagnosis of the heating of the o2 sensor before your primary catalytic convertors</description>
+</table>
+<table type="Switch" name="O2 Diagnosis behind Primary Catalyst" category="System Control Toggles" sizey="1">
+      <state name="Enabled" data="1" />
+      <state name="Disabled" data="0" />
+      <description>This enables or disables diagnosis of the o2 sensor behind your primary catalytic convertors</description>
+</table>
+<table type="Switch" name="O2 Diagnosis before Primary Catalyst" category="System Control Toggles" sizey="1">
+      <state name="Enabled" data="1" />
+      <state name="Disabled" data="0" />
+      <description>This enables or disables diagnosis of the o2 sensor before your primary catalytic convertors</description>
+</table>		
+<table type="Switch" name="Catalyst Diagnosis: Europe-Mode" category="System Control Toggles" sizey="1">
+      <state name="Enabled" data="1" />
+      <state name="Disabled" data="0" />
+      <description>This will disable checks for catalytic efficiency to a level</description>
+</table>	
+<table type="Switch" name="Vehicle Speed Control Codeword" category="System Control Toggles" sizey="1">
+	 <state name="Enabled" data="1" />
+     <state name="Disabled" data="0" />
+     <description>This will disable the routine that disables the vehicle at a set speed</description>
+</table>
+<table type="3D" name="KFWDKMSN - Map for the desired throttle blade angle" category="Air-Flow" storagetype="uint16" endian="little" sizex="6" sizey="16" userlevel="1" >
+	<scaling units="Throttle Angle %" expression="x*.001526" to_byte="x/.001526" format="0.0000" fineincrement=".005" coarseincrement="1" min="0" max="5000"/>
+	<table type="X Axis" name="Engine Speed" storagetype="uint16" sizey="6" >
+		<scaling units="RPM" expression="x*.25" to_byte="x/.25" format="0.000" fineincrement="1" coarseincrement="10" />
+	</table>
+	<table type="Y Axis" name="MAF AirFlow" storagetype="uint16" sizey="16" >
+		<scaling units="Kg/h" expression="x*.1" to_byte="x/.1" format="0.000" fineincrement="1" coarseincrement="10" />
+	</table>
+	<description>Map for the desired throttle blade angle.</description>
+</table>
+<table type="3D" name="KFMSNWDK - Map for scaled mass flow over throttle valve" category="Air-Flow" storagetype="uint16" endian="little" sizex="6" sizey="16" userlevel="1" >
+	<scaling units="MAF KG/H" expression="x*.1" to_byte="x/.1" format="0.000" fineincrement=".005" coarseincrement="1" min="0" max="5000"/>
+	<table type="X Axis" name="Engine Speed" storagetype="uint16" sizey="6" >
+		<scaling units="RPM" expression="x*.25" to_byte="x/.25" format="0.000" fineincrement="1" coarseincrement="10" />
+	</table>
+	<table type="Y Axis" name="Throttle Angle" storagetype="uint16" sizey="16" >
+		<scaling units="%" expression="x*.001526" to_byte="x/.001526" format="0.000" fineincrement="1" coarseincrement="10" />
+	</table>
+	<description>Map for scaled mass flow over throttle valve.</description>
+</table>
+<table type="2D" name="WDKUGDN - Throttle angle necessary for 95 % of the maximum possible air charge" category="Air-Flow" storagetype="uint16" endian="little" sizex="1" sizey="12" userlevel="1" >
+	<scaling units="Throttle Angle %" expression="x*.001526" to_byte="x/.001526" format="0.0000" fineincrement=".005" coarseincrement="1" min="0" max="5000"/>
+	<table type="X Axis" name="Engine Speed" storagetype="uint8" sizex="12" >
+		<scaling units="RPM" expression="x*40" to_byte="x/40" format="0.0" fineincrement="1" coarseincrement="10" />
+	</table>
+	<description>Throttle angle necessary for 95 % of the maximum possible air charge.</description>
+</table>
+<table type="2D" name="NASNOT - Speed threshold for ASR prohibited due to stalling protection" category="ASR" storagetype="uint8" endian="little" sizey="1" sizex="1" userlevel="1">
+	<scaling units="RPM" expression="x*40" to_byte="x/40"  format="0" fineincrement="5" coarseincrement="100" min="0" max="10200" />
+	<table type="X Axis" name="Engine Speed (RPM)" sizex="1">
+		<data></data>
+	</table>
+	<table type="Y Axis" name="" sizey="1">
+		<data></data>
+	</table>
+	<description>Speed threshold for ASR prohibited due to stalling protection.</description>
+</table>
+ <table type="2D" name="CWDMFAB - Software switch for slope limitation" category="Project Config" storagetype="uint8" endian="little" sizey="1" sizex="1" userlevel="1">
+	<scaling units="Bytes" expression="x" to_byte="x"  format="0" fineincrement="5" coarseincrement="100" min="0" max="255" />
+	<table type="X Axis" name="" sizex="1">
+		<data></data>
+	</table>
+	<table type="Y Axis" name="" sizey="1">
+		<data></data>
+	</table>
+	<description>CWDMFAB - Software switch for slope limitation.</description>
+</table>
+ <table type="2D" name="CWZWE - Ignition-timing interventions active for MD structure" category="Project Config" storagetype="uint8" endian="little" sizey="1" sizex="1" userlevel="1">
+	<scaling units="Bytes" expression="x" to_byte="x"  format="0" fineincrement="5" coarseincrement="100" min="0" max="255" />
+	<table type="X Axis" name="" sizex="1">
+		<data></data>
+	</table>
+	<table type="Y Axis" name="" sizey="1">
+		<data></data>
+	</table>
+	<description>CWZWE - Ignition-timing interventions active for MD structure.</description>
+</table>
+ <table type="2D" name="CNFKUPPL - Clutch information (1 = Disabled)" category="Project Config" storagetype="uint8" endian="little" sizey="1" sizex="1" userlevel="1">
+	<scaling units="Bytes" expression="x" to_byte="x"  format="0" fineincrement="5" coarseincrement="100" min="0" max="255" />
+	<table type="X Axis" name="" sizex="1">
+		<data></data>
+	</table>
+	<table type="Y Axis" name="" sizey="1">
+		<data></data>
+	</table>
+	<description>CNFKUPPL - Clutch information (1 or any other digit = Disable information about Clutch switch).</description>
+</table>
+ <table type="2D" name="CWDASC - ASC monitoring switchover" category="Project Config" storagetype="uint8" endian="little" sizey="1" sizex="1" userlevel="1">
+	<scaling units="Bytes" expression="x" to_byte="x"  format="0" fineincrement="5" coarseincrement="100" min="0" max="255" />
+	<table type="X Axis" name="" sizex="1">
+		<data></data>
+	</table>
+	<table type="Y Axis" name="" sizey="1">
+		<data></data>
+	</table>
+	<description>CWDASC - ASC monitoring switchover (0/1 Enable/Disable ASC Alive counter).</description>
+</table>
+ <table type="2D" name="CWNOCINS = Configuration for vehicle variant with / without CAN instrument cluster" category="Project Config" storagetype="uint8" endian="little" sizey="1" sizex="1" userlevel="1">
+	<scaling units="Bytes" expression="x" to_byte="x"  format="0" fineincrement="5" coarseincrement="100" min="0" max="255" />
+	<table type="X Axis" name="" sizex="1">
+		<data></data>
+	</table>
+	<table type="Y Axis" name="" sizey="1">
+		<data></data>
+	</table>
+	<description>CWNOCINS - Configuration for vehicle variant with / without CAN instrument cluster (1 = DISABLED).</description>
+</table>
+<!-- THIS CAUSE LIMP MODE CAR NO START ANYMORE
+<table type="2D" name="CWNOMSRU - MSR monitoring not active" category="Project Config" storagetype="uint8" endian="little" sizey="1" sizex="1" userlevel="1">
+	<scaling units="Bytes" expression="x" to_byte="x"  format="0" fineincrement="5" coarseincrement="100" min="0" max="255" />
+	<table type="X Axis" name="" sizex="1">
+		<data></data>
+	</table>
+	<table type="Y Axis" name="" sizey="1">
+		<data></data>
+	</table>
+	<description>CWNOMSRU - MSR monitoring not active.</description>
+</table>
+-->
+<table type="2D" name="CWZWVMX - Ignition-timing intervention for VMAX limiting" category="Project Config" storagetype="uint8" endian="little" sizey="1" sizex="1" userlevel="1">
+	<scaling units="Bytes" expression="x" to_byte="x"  format="0" fineincrement="5" coarseincrement="100" min="0" max="255" />
+	<table type="X Axis" name="" sizex="1">
+		<data></data>
+	</table>
+	<table type="Y Axis" name="" sizey="1">
+		<data></data>
+	</table>
+	<description>CWMDKOG - Ignition timing adjusted to retard for limiting vacuum (0/1, Disable/Enable).</description>
+</table>
+<table type="2D" name="CWMDKOG - Ignition timing adjusted to retard for limiting vacuum" category="Project Config" storagetype="uint8" endian="little" sizey="1" sizex="1" userlevel="1">
+	<scaling units="Bytes" expression="x" to_byte="x"  format="0" fineincrement="5" coarseincrement="100" min="0" max="255" />
+	<table type="X Axis" name="" sizex="1">
+		<data></data>
+	</table>
+	<table type="Y Axis" name="" sizey="1">
+		<data></data>
+	</table>
+	<description>CWMDKOG - Ignition timing adjusted to retard for limiting vacuum (0/1, Disable/Enable).</description>
+</table>
+<table type="2D" name="CWDTHM - Function Monitoring E-Thermostat" category="Project Config" storagetype="uint8" endian="little" sizey="1" sizex="1" userlevel="1">
+	<scaling units="Bytes" expression="x" to_byte="x"  format="0" fineincrement="5" coarseincrement="100" min="0" max="255" />
+	<table type="X Axis" name="" sizex="1">
+		<data></data>
+	</table>
+	<table type="Y Axis" name="" sizey="1">
+		<data></data>
+	</table>
+	<description>CWDTHM - Function DTHM (0 = no E-Thermostat Monitoring).</description>
+</table>
+<table type="2D" name="CBGRLP - Configuration function BGRLP" category="Project Config" storagetype="uint8" endian="little" sizey="1" sizex="1" userlevel="1">
+	<scaling units="Bytes" expression="x" to_byte="x"  format="0" fineincrement="5" coarseincrement="100" min="0" max="255" />
+	<table type="X Axis" name="" sizex="1">
+		<data></data>
+	</table>
+	<table type="Y Axis" name="" sizey="1">
+		<data></data>
+	</table>
+	<description>
+- Configuration CBGRLP = 0 that means prediction off, ti post-injection disabled
+- Configuration CBGRLP = 2 that means prediction off, ti post-injection enabled
+- Configuration CBGRLP = 3 that means prediction on, ti post-injection enabled
+</description>
+</table>
+<table type="2D" name="FPVMXN - Factor for maximum pressure ratio" category="Manifold Pressure" storagetype="uint16" endian="little" sizex="1" sizey="4" userlevel="1" >
+	<scaling units="Factor" expression="x*.000031" to_byte="x/.000031" format="0.00000" fineincrement=".00005" coarseincrement="1" min="0" max="5000"/>
+	<table type="X Axis" name="Engine Speed" storagetype="uint16" sizex="6" >
+		<scaling units="RPM" expression="x*.25" to_byte="x/.25" format="0.0" fineincrement="1" coarseincrement="10" />
+	</table>
+	<description>FPVMXN - Factor for pressure ratio maximum.</description>
+</table>
+<table type="2D" name="FPVMXN2 - Factor for maximum pressure ratio with secondary last sensor" category="Manifold Pressure" storagetype="uint16" endian="little" sizex="1" sizey="6" userlevel="1" >
+	<scaling units="Factor" expression="x*.000031" to_byte="x/.000031" format="0.00000" fineincrement=".00005" coarseincrement="1" min="0" max="5000"/>
+	<table type="X Axis" name="Engine Speed" storagetype="uint16" sizex="6" >
+		<scaling units="RPM" expression="x*.25" to_byte="x/.25" format="0.0" fineincrement="1" coarseincrement="10" />
+	</table>
+	<description>FPVMXN2 - Factor for maximum pressure ratio with secondary last sensor.</description>
+</table>
+<table type="3D" name="KFURL - Conversion factor from ps->rl dependent on camshaft adjustment sumode=0" category="Manifold Pressure" storagetype="uint16" endian="little" sizex="16" sizey="10" userlevel="1" >
+	<scaling units="%/hPa" expression="x*.000005" to_byte="x/.000005" format="0.000000" fineincrement=".000005" coarseincrement="1" min="0" max="50"/>
+	<table type="X Axis" name="Engine Speed" storagetype="uint16" sizey="16" >
+		<scaling units="RPM" expression="x*.25" to_byte="x/.25" format="0.0" fineincrement="1" coarseincrement="10" />
+	</table>
+	<table type="Y Axis" name="Grad KW" storagetype="uint8" sizey="16" >
+		<scaling units="Grad KW" expression="x*.50" to_byte="x/.50" format="0.000" fineincrement="1" coarseincrement="10" />
+	</table>
+	<description>KFURL - Conversion factor from ps->rl dependent on camshaft adjustment sumode=0.</description>
+</table>
+<table type="2D" name="MDNORM - Maximum limit indicate engine torque" category="Limiters" storagetype="uint8" endian="little" sizey="1" sizex="1" userlevel="1">
+	<scaling units="Nm" expression="x*16" to_byte="x/16"  format="0" fineincrement="5" coarseincrement="100" min="0" max="255" />
+	<table type="X Axis" name="MDNORM" sizex="1">
+		<data></data>
+	</table>
+	<table type="Y Axis" name="" sizey="1">
+		<data></data>
+	</table>
+	<description>MDNORM - Maximum limit indicate engine torque.</description>
+</table>
+<table type="2D" name="PUE - Substitute value for ambient pressure in case of sensor failure" category="Manifold Pressure" storagetype="uint16" endian="little" sizey="1" sizex="1" userlevel="1">
+	<scaling units="hPa" expression="x*.039063" to_byte="x/.039063"  format="0" fineincrement="5" coarseincrement="100" min="0" max="255" />
+	<table type="X Axis" name="PUE" sizex="1">
+		<data></data>
+	</table>
+	<table type="Y Axis" name="" sizey="1">
+		<data></data>
+	</table>
+	<description>PUE - Substitute value for ambient pressure in case of sensor failure.</description>
+</table>
+<table type="2D" name="PUMN - Minimum ambient pressure limitation" category="Manifold Pressure" storagetype="uint16" endian="little" sizey="1" sizex="1" userlevel="1">
+	<scaling units="hPa" expression="x*.039063" to_byte="x/.039063"  format="0" fineincrement="5" coarseincrement="100" min="0" max="255" />
+	<table type="X Axis" name="PUMN" sizex="1">
+		<data></data>
+	</table>
+	<table type="Y Axis" name="" sizey="1">
+		<data></data>
+	</table>
+	<description>PUMN - Minimum ambient pressure limitation.</description>
+</table>
+<table type="2D" name="PUMX - Maximum ambient pressure limitation" category="Manifold Pressure" storagetype="uint16" endian="little" sizey="1" sizex="1" userlevel="1">
+	<scaling units="hPa" expression="x*.039063" to_byte="x/.039063"  format="0" fineincrement="5" coarseincrement="100" min="0" max="255" />
+	<table type="X Axis" name="PUMX" sizex="1">
+		<data></data>
+	</table>
+	<table type="Y Axis" name="" sizey="1">
+		<data></data>
+	</table>
+	<description>PUMX - Maximum ambient pressure limitation.</description>
+</table>
+</rom>
+<rom base="BMWBOSCH72">
+ <romid>
+   <internalidaddress>FC6E</internalidaddress>
+   <internalidstring>6901</internalidstring>
+   <ecuid>6901R412</ecuid>
+   <year>(SW: 6901R412)</year>
+   <market>EU</market>
+   <make>BMW</make>
+   <filesize>64kb</filesize>
+ </romid>
+<!-- Manifold Pressure -->
+<table name="PUE - Substitute value for ambient pressure in case of sensor failure" storageaddress="0xB66C"/>
+<table name="PUMN - Minimum ambient pressure limitation" storageaddress="0xB66E"/>
+<table name="PUMX - Maximum ambient pressure limitation" storageaddress="0xB670"/>
+<table name="FPVMXN - Factor for maximum pressure ratio" storageaddress="0xA90C">
+<table type="Y Axis" storageaddress="0xA904" />
+</table>
+<table name="FPVMXN2 - Factor for maximum pressure ratio with secondary last sensor" storageaddress="0xA92A">
+<table type="Y Axis" storageaddress="0xA8D0" />
+</table>
+<table name="KFURL - Conversion factor from ps->rl dependent on camshaft adjustment sumode=0" storageaddress="0x4806">
+<table type="X Axis" storageaddress="0x5700" />
+<table type="Y Axis" storageaddress="0x1AA3" />
+</table>
+<!-- Project Configuration -->
+<table name="ESKONF - Configuration of power stage (Actuators)" storageaddress="0x1B2C"/>
+<table name="CWDMFAB - Software switch for slope limitation" storageaddress="0x1EC0"/>
+<table name="CWZWE - Ignition-timing interventions active for MD structure" storageaddress="0x8"/>
+<table name="CNFKUPPL - Clutch information (1 = Disabled)" storageaddress="0x1D8D"/>
+<table name="CWDASC - ASC monitoring switchover" storageaddress="0x61"/>
+<table name="CWNOCINS - Configuration for vehicle variant with / without CAN instrument cluster" storageaddress="0xA5EB"/>
+<!--
+<table name="CWNOMSRU - MSR monitoring not active" storageaddress="0x7AD4"/>
+-->
+<table name="CWZWVMX - Ignition-timing intervention for VMAX limiting" storageaddress="0x9"/>
+<table name="CWMDKOG - Ignition timing adjusted to retard for limiting vacuum" storageaddress="0x16F"/>
+<table name="CWDTHM - Function Monitoring E-Thermostat" storageaddress="0xA195"/>
+<table name="CBGRLP - Configuration function BGRLP" storageaddress="0x8A"/>
+<!--TODO
+<table name ="CWSTA - Automatic Comfort Start" storageaddress="0x243F"/>
+<table name="CDHSH: Heater Diagnosis behind Catalyst" storageaddress="0x1FED"/>
+<table name="CDHSV: Heater Diagnosis before Catalyst" storageaddress="0x1FEE"/>
+<table name="O2 Diagnosis behind Primary Catalyst" storageaddress="0x1FF1"/>
+<table name="O2 Diagnosis before Primary Catalyst" storageaddress="0x1FF2" />
+<table name="Catalyst Diagnosis: Europe-Mode" storageaddress="0x1FF6" />
+<table name="Vehicle Speed Control Codeword" storageaddress="0xA6A7" />
+-->
+<!-- Limiters Releated -->
+<table name="NMAX - Engine Speed Limiter" storageaddress="0x4302"/>
+<table name="MDNORM - Maximum limit indicate engine torque" storageaddress="0x108B"/>
+<!-- Fuel Overrun Releated -->
+<table name="NWEM - Resume Engine Speed" storageaddress="0x90AB"/>
+<table name="KFTVSA - Delay time for Fuel CutOff" storageaddress="0x900B"/>
+<table name="KFTVSAM - Delay time for Fuel CutOff Manual" storageaddress="0x904B"/>
+<!-- Fuel Injection Releated -->
+<table name="TEMIN - Minimum Injector Time" storageaddress="0x4260"/>
+<table name="TVUB - Injector offset dependent on Voltage" storageaddress="0x59CA"/>
+<table name="KRKTE - Airmass to Fuel Injector Time Conversion" storageaddress="0x9CC6"/>
+<table name="LAMFAVL - Lambda Map at FullLoad" storageaddress="0xA15E">
+<table type="X Axis" storageaddress="0x1A06" />
+</table>
+<table name="KFLF - Lambda Map at PartLoad" storageaddress="0x9E45">
+<table type="X Axis" storageaddress="0x3C0A" />
+<table type="Y Axis" storageaddress="0x9E29" />
+</table>
+<table name="KFLAMFA - Lambda ThrottleMap" storageaddress="0xA08C">
+<table type="X Axis" storageaddress="0x5A10" />
+<table type="Y Axis" storageaddress="0xA075" />
+</table>
+<!-- Air-Flow Releated -->
+<table name="KFMIRL - MAF Target Filling" storageaddress="0x2F3A">
+<table type="X Axis" storageaddress="0x2F1A" />
+<table type="Y Axis" storageaddress="0x5722" />
+</table>
+<table name="MLHFM - MAF Sensor Scaling" storageaddress="0x32B2"/>
+<table name="MLMAX - Maximum AirFlow" storageaddress="0xB51A"/>
+<table name="MLOFS - Offset for Air Mass Flow Meter" storageaddress="0x425A"/>
+<table name="MLHFM - MAF Linearization table" storageaddress="0x32B2"/>
+<table name="KFMLDMX - MAF Plausibility Upper Limit" storageaddress="0xB5A0">
+<table type="X Axis" storageaddress="0xB634" />
+<table type="Y Axis" storageaddress="0xB622" />
+</table>
+<table name="WDKUGDN - Throttle angle necessary for 95 % of the maximum possible air charge" storageaddress="0xA8B2">
+<table type="X Axis" storageaddress="0x19E8" />
+</table>
+<table name="KFWDKMSN - Map for the desired throttle blade angle" storageaddress="0x31B2">
+<table type="X Axis" storageaddress="0x31A6" />
+<table type="Y Axis" storageaddress="0x3186" />
+</table>
+<table name="KFMSNWDK - Map for scaled mass flow over throttle valve" storageaddress="0x36E2">
+<table type="X Axis" storageaddress="0x36D6" />
+<table type="Y Axis" storageaddress="0x36B6" />
+</table>
+<!-- Ignition Timing Releated --> 
+<table name="SY_WMIN - Minimum Ignition Angle" storageaddress="0x3F17"/>
+<table name="KFZW1 - Basic Ignition Timing Variant 1" storageaddress="0xBC2">
+<table type="X Axis" storageaddress="0x1A6E" />
+<table type="Y Axis" storageaddress="0x1A17" />
+</table>
+<table name="KFZW2 - Basic Ignition Timing Variant 2" storageaddress="0xD42">
+<table type="X Axis" storageaddress="0x1A6E" />
+<table type="Y Axis" storageaddress="0x1A17" />
+</table>
+<table name="KFZWOP - Optimal Ignition Timing Variant 1" storageaddress="0x220">
+<table type="X Axis" storageaddress="0x2EBE" />
+<table type="Y Axis" storageaddress="0x5722" />
+</table>
+<table name="KFZWOP2 - Optimal Ignition Timing Variant 2" storageaddress="0x320">
+<table type="X Axis" storageaddress="0x2EBE" />
+<table type="Y Axis" storageaddress="0x5722" />
+</table>
+<table name="KFZWVL - Full Load Ignition Timing" storageaddress="0xEC2">
+<table type="X Axis" storageaddress="0x1A39" />
+<table type="Y Axis" storageaddress="0x1A17" />
+</table>
+<table name="KFZWMN - Minimal Igniton Angle Map" storageaddress="0xF0A">
+<table type="X Axis" storageaddress="0x1A61" />
+<table type="Y Axis" storageaddress="0x1A06" />
+</table>
+<table name="KFZWMNST - Minimal Igniton Angle Map during Warmup" storageaddress="0xFCA">
+<table type="X Axis" storageaddress="0x1A61" />
+<table type="Y Axis" storageaddress="0x1A06" />
+</table>
+<table name="KFZWKS - Ignition Angle Map for Knock Protection" storageaddress="0x5A1A">
+<table type="X Axis" storageaddress="0x5A10" />
+<table type="Y Axis" storageaddress="0x5A00" />
+</table>
+<table name="KFKRMX - Maximum Ignition Retard due to Knock" storageaddress="0x91F9">
+<table type="X Axis" storageaddress="0x91F6" />
+<table type="Y Axis" storageaddress="0x91E6" />
+</table>
+<!-- ASR -->
+<table name="NASNOT - Speed threshold for ASR prohibited due to stalling protection" storageaddress="0xA"/>
+</rom>
+
+<rom base="BMWBOSCH72">
+ <romid>
+   <internalidaddress>FC6E</internalidaddress>
+   <internalidstring>6520</internalidstring>
+   <ecuid>6520R3Y6</ecuid>
+   <year>(SW: 6520R3Y6)</year>
+   <market>EU</market>
+   <make>BMW</make>
+   <filesize>64kb</filesize>
+ </romid>
+<!-- Limiters Releated -->
+<table name="NMAX - Engine Speed Limiter" storageaddress="0x4302"/>
+<!-- Fuel Overrun Releated -->
+<table name="NWEM - Resume Engine Speed" storageaddress="0x90AB"/>
+<table name="KFTVSA - Delay time for Fuel CutOff" storageaddress="0x900B"/>
+<table name="KFTVSAM - Delay time for Fuel CutOff Manual" storageaddress="0x904B"/>
+<!-- Fuel Injection Releated -->
+<table name="TEMIN - Minimum Injector Time" storageaddress="0x4260"/>
+<table name="TVUB - Injector offset dependent on Voltage" storageaddress="0x59C6"/>
+<table name="KRKTE - Airmass to Fuel Injector Time Conversion" storageaddress="0x9DD3"/>
+<table name="LAMFAVL - Lambda Map at Full Load" storageaddress="0xA26F"/>
+<table name="KFLF - Lambda Map at Part Load" storageaddress="0x9F53"/>
+<table name="KFLAMFA - Lambda Throttle Map" storageaddress="0xA19E"/>
+<!-- Air-Flow Releated -->
+<table name="KFMIRL - MAF Target Filling" storageaddress="0x2F34"/>
+<table name="MAF Sensor Scaling" storageaddress="0x32A6"/>
+<table name="MLMAX - Maximum AirFlow" storageaddress="0xB55E"/>
+<table name="MLOFS - Offset for Air Mass Flow Meter" storageaddress="0x425A"/>
+<table name="MLHFM - MAF Linearization table" storageaddress="0x32A6"/>
+<table name="KFMLDMX - MAF Plausibility Upper Limit" storageaddress="0xB5E4"/>
+<!-- Ignition Timing Releated --> 
+<table name="SY_WMIN - Minimum Ignition Angle" storageaddress="0x3F17"/>
+<table name="KFZW1 - Basic Ignition Timing Variant 1" storageaddress="0xBEF"/>
+<table name="KFZW2 - Basic Ignition Timing Variant 2" storageaddress="0xD6F"/>
+<table name="KFZWOP - Optimal Ignition Timing Variant 1" storageaddress="0x220"/>
+<table name="KFZWOP2 - Optimal Ignition Timing Variant 2" storageaddress="0x320"/>
+<table name="KFZWVL - Full Load Ignition Timing" storageaddress="0xEEF"/>
+<table name="KFZWMN - Minimal Igniton Angle Map" storageaddress="0xF37"/>
+<table name="KFZWMNST - Minimal Igniton Angle Map during Warmup" storageaddress="0xFF7"/>
+<table name="KFZWKS - Ignition Angle Map for Knock Protection" storageaddress="0x5A16"/>
+<table name="KFKRMX - Maximum Ignition Retard due to Knock" storageaddress="0x91F9"/>
+<!-- System Codeword Toggles -->
+<table name ="CWSTA: Codeword Automatic Comfort Start" storageaddress="0x243F"/>
+<table name="CDHSH: Heater Diagnosis behind Catalyst" storageaddress="0x1FED"/>
+<table name="CDHSV: Heater Diagnosis before Catalyst" storageaddress="0x1FEE"/>
+<table name="O2 Diagnosis behind Primary Catalyst" storageaddress="0x1FF1"/>
+<table name="O2 Diagnosis before Primary Catalyst" storageaddress="0x1FF2" />
+<table name="Catalyst Diagnosis: Europe-Mode" storageaddress="0x1FF6" />
+<table name="Vehicle Speed Control Codeword" storageaddress="0xA6A7" />
+</rom>
+</roms>
